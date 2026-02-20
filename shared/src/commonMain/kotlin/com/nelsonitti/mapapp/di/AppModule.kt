@@ -8,7 +8,7 @@ import org.koin.core.annotation.Factory
 import org.koin.core.annotation.Module
 
 @Module
-@ComponentScan("com.app.data")
+@ComponentScan("com.nelsonitti.mapapp")
 class AppModule {
 
     @Factory
