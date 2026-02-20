@@ -8,11 +8,9 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
-import org.koin.core.annotation.KoinViewModel
 
 data class PokemonListUiState(val isLoading: Boolean = true, val pokemons: List<Pokemon> = emptyList(), val error: String? = null)
 
-@KoinViewModel
 class PokemonListViewModel( private val getPokemonListUseCase: GetPokemonListUseCase) : ViewModel() {
 
     private val _state = MutableStateFlow(PokemonListUiState());

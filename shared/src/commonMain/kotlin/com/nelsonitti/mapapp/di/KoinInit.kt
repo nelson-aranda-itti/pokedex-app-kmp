@@ -1,8 +1,9 @@
 package com.nelsonitti.mapapp.di
 
+import org.koin.core.context.startKoin
 import org.koin.dsl.KoinAppDeclaration
-import org.koin.plugin.module.dsl.startKoin
 
-fun initKoin(appDeclaration: KoinAppDeclaration = {}) {
-    startKoin<AppModule>()
+fun initKoin(appDeclaration: KoinAppDeclaration = {}) = startKoin {
+    appDeclaration()
+    modules(appModule)
 }
