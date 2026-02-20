@@ -4,7 +4,7 @@ import Shared
 @main struct iOSApp: App {
     
     init() {
-        KoinHelperKt.initKoinIos()
+        KoinHelperKt.startKoinIos()
     }
 
     var body: some Scene {
