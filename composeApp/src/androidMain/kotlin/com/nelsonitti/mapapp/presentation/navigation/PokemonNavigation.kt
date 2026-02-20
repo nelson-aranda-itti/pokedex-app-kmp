@@ -37,7 +37,10 @@ fun PokemonNavigation() {
             arguments = listOf(navArgument("pokemonId") { type = NavType.IntType })
         ) { backStackEntry ->
             val pokemonId = backStackEntry.arguments?.getInt("pokemonId") ?: 0
-            PokemonDetailScreen(pokemonId = pokemonId)
+            PokemonDetailScreen(
+                pokemonId = pokemonId,
+                onBackClick = { navController.popBackStack() }
+            )
         }
     }
 }

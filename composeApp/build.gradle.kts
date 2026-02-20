@@ -22,6 +22,11 @@ kotlin {
             implementation(libs.koin.androidx.compose)
             implementation(libs.koin.android)
             implementation(libs.androidx.navigation.compose)
+            implementation(libs.coil.compose)
+            implementation(libs.androidx.material3)
+            implementation(libs.androidx.material3.windowSizeClass)
+            implementation(libs.androidx.material3.adaptive.navigationSuite)
+            implementation(libs.androidx.material)
         }
         commonMain.dependencies {
             implementation(libs.compose.runtime)
@@ -30,6 +35,7 @@ kotlin {
             implementation(libs.compose.ui)
             implementation(libs.compose.components.resources)
             implementation(libs.compose.uiToolingPreview)
+            implementation(libs.icons.lucide)
             implementation(libs.androidx.lifecycle.viewmodelCompose)
             implementation(libs.androidx.lifecycle.runtimeCompose)
             implementation(projects.shared)
